@@ -34,3 +34,7 @@ Notice: Email & Phone Number are only required for Log in & Sign In puporses onl
  -The website is designed to be user-friendly and easy to navigate, making it accessible to all users. 
  -With future plans to add a blog and community section, the website will continue to grow and provide even more value to its users. 
  -Overall, this website is a great resource for anyone who loves this enriching blend and wants to connect with other driker's around the world.
+## Licenses
+- This project is licensed under the MIT License
+## Author
+Prince Evanson
