@@ -1,0 +1,154 @@
+body {
+    background-color: black;
+    background-size: cover;
+    border-top: 100px solid transparent;
+    border-bottom: 100px solid transparent;
+}
+
+main {
+    border-width: 3px;
+    border-style: solid;
+    margin: 50px;
+    border-color: rgba(219, 217, 217, 0.719);
+    border-top-color: black;
+    border-bottom-color: black;
+    border-width: solid transparent;
+}
+
+
+header {
+    background-color: rgba(158, 156, 156, 0.089);
+    ;
+    color: rgba(219, 217, 217, 0.719);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: medium;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: rgba(219, 217, 217, 0.719);
+}
+
+h1 {
+    color: rgba(219, 217, 217, 0.719);
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 80px;
+    text-decoration: underline;
+}
+
+h2 {
+    color: rgba(219, 217, 217, 0.719);
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: x-large;
+    text-decoration: underline;
+}
+
+h3 {
+    color: rgba(219, 217, 217, 0.719);
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+    text-decoration: underline;
+}
+
+p {
+    color: rgba(219, 217, 217, 0.719);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    text-indent: 50px;
+    font-size: larger;
+    font-weight: bold;
+}
+
+ul {
+    color: rgba(219, 217, 217, 0.719);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: left;
+    font-weight: bold;
+    font-size: large;
+    text-align: center;
+    list-style: none;
+}
+
+label {
+    color: rgba(219, 217, 217, 0.719);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+button {
+    color: rgb(0, 0, 0);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: large;
+    font-weight: bold;
+    background-color: green;
+    border: 2px solid rgb(0, 0, 0);
+    padding: 10px 20px;
+    cursor: pointer;
+    margin-left: 300px;
+    margin-right: 300px;
+
+}
+
+
+nav {
+    counter-reset: nav-counter;
+    color: rgba(219, 217, 217, 0.719);
+    font-family: 'Times New Roman', Times, serif;
+    padding: 10px;
+    font-size: x-large;
+    text-align: center;
+}
+
+nav a {
+    color: rgba(219, 217, 217, 0.719);
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 100px;
+    font-weight: Bold;
+}
+
+div {
+    padding: 20px;
+    text-align: center;
+}
+
+form {
+    text-align: center;
+    color: rgba(219, 217, 217, 0.719);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    font-weight: bold;
+}
+
+footer {
+    color: rgba(219, 217, 217, 0.719);
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 100px;
+}
+
+.style {
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    height: 50px;
+    width: 50px;
+    font-size: 40p;
+    border-color: rgba(219, 217, 217, 0.719);
+    border: 9px solid;
+    justify-content: center;
+    align-items: center
+}
+
+.category {
+    font-size: 50px;
+    font-weight: bold;
+}
